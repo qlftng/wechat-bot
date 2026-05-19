@@ -1,0 +1,26 @@
+# 配置文件（含 API 密钥，切勿提交）
+config.py
+
+# SQLite 数据库
+*.db
+*.db-shm
+*.db-wal
+
+# 本地数据
+chat_data.json
+wechat_data.json
+profile.json
+seen_msgs.json
+digests/
+
+# 日志
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 系统
+.DS_Store
+Thumbs.db
